@@ -1,5 +1,10 @@
 July 19, 2022 - Mileage: 97849
 
+
+When replacing the stock end links, tried to even out the ride height on the front.  The passenger front side appears to still be too high.
+
+To do this, raise the front then raise the spring.  The bolt should spin freely.  If it doesn't, add more pressure to the leaf spring with the jack.  Turn counter clockwise to lower the front.
+
 Installed rear lowering bolts and dropped the rear several inches.
 It could be too low.
 
